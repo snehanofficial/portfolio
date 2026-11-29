@@ -1,0 +1,7 @@
+
+# Old resume PDF → Current resume page
+/assets/Resume.pdf https://snehan.vercel.app/resume 301!
+
+# Old homepage → New homepage
+/index.html https://snehan.vercel.app/ 301!
+/ https://snehan.vercel.app/ 301!
